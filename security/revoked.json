@@ -1,0 +1,10 @@
+{
+  "payload": {
+    "format": "MC-REVOKE1",
+    "v": 1,
+    "product": "shuma-chaxun",
+    "issued_at": "2026-12-10T20:16:24+00:00",
+    "revoked": []
+  },
+  "sig": "O9nE6jGbadu8of9SvdU2ZZy9qQwSvHCB7KNcCvIzyP4so7QZ3lbWO8AlK4xR7mfjw2oT49K2NvjnvSgaxjYdBg"
+}
