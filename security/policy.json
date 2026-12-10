@@ -3,12 +3,12 @@
     "format": "MC-POLICY1",
     "v": 1,
     "product": "shuma-chaxun",
-    "issued_at": "2026-12-10T20:16:24+00:00",
-    "min_version": "v39",
+    "issued_at": "2026-12-10T23:54:24+00:00",
+    "min_version": "v40",
     "check_interval_hours": 12,
     "offline_grace_hours": 168,
     "enforce": true,
     "message": ""
   },
-  "sig": "-Df0sGfCwAP4qzZn3oy7994xHAbT_jFBrK9qgAfjIjkw0gLA6F0Y6trpALU5povuYzG1kOYxc0YRFlghFgvcCQ"
+  "sig": "cSK6NgqOPxdJPeG7hKWU0xRKDzY7dNER9tu_D3xomvyABf5obfEZIKryrifjJBJjX33GHJBJU8EKoKHde9gGAA"
 }
